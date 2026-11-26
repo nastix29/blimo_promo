@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блимо — спокойствие за близких</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="img/bee.png" alt="пчелка">
+            <span>блимо</span>
+        </a>
+        <nav class="menu">
+            <a href="#features">Функции</a>
+            <a href="#steps">Как начать</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#price">Подписка</a>
+            <a href="#faq">Вопросы</a>
+        </nav>
+        <a href="#download" class="btn header-btn">Скачать</a>
+        <button class="burger" id="burger">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+        <img src="img/bee.png" alt="" class="hero-bee hero-bee-small">
+        <h1 class="hero-title reveal">Мы не можем быть<br>рядом всегда</h1>
+        <img src="img/bee.png" alt="" class="hero-bee hero-bee-big">
+    </section>
+
+    <section class="know">
+        <svg class="heart heart-1" viewBox="0 0 24 22"><path d="M12 21.6 10.3 20C4.2 14.5 0 10.7 0 6.2 0 2.7 2.7 0 6.2 0c2 0 3.9.9 5.8 2.4C13.9.9 15.8 0 17.8 0 21.3 0 24 2.7 24 6.2c0 4.5-4.2 8.3-10.3 13.8L12 21.6Z"/></svg>
+        <p class="know-text reveal">Но можем знать, когда нужна помощь</p>
+        <svg class="heart heart-2" viewBox="0 0 24 22"><path d="M12 21.6 10.3 20C4.2 14.5 0 10.7 0 6.2 0 2.7 2.7 0 6.2 0c2 0 3.9.9 5.8 2.4C13.9.9 15.8 0 17.8 0 21.3 0 24 2.7 24 6.2c0 4.5-4.2 8.3-10.3 13.8L12 21.6Z"/></svg>
+    </section>
+
+    <!-- ЗАБОТА СТАЛА ПРОЩЕ -->
+    <section class="care container">
+        <div class="care-left">
+            <h2 class="care-title reveal">Забота<br>стала проще</h2>
+            <p class="care-text reveal">Блимо собирает в одном приложении всё, что нужно для ухода за пожилым близким: здоровье, лекарства, врачей, сиделок и связь с семьёй.</p>
+            <a href="#download" class="btn reveal">Скачать →</a>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-num" data-number="1">0</span>
+                    <span class="stat-unit">касание</span>
+                    <p>до сигнала SOS</p>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-number="5">0</span>
+                    <span class="stat-unit">минут</span>
+                    <p>и дежурный врач перезвонит</p>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-number="0">0</span>
+                    <span class="stat-unit">паролей</span>
+                    <p>вход по номеру телефона</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="care-right">
+            <div class="laptop reveal">
+                <img src="img/screen-main.jpg" alt="Главный экран Блимо">
+            </div>
+            <div class="note note-1">
+                <span class="note-dot"></span>
+                <div><b>Мама приняла таблетки</b><small>09:00 · Кардиомагнил</small></div>
+            </div>
+            <div class="note note-2">
+                <span class="note-dot"></span>
+                <div><b>Сиделка пришла</b><small>14:00 · Елена Красильникова</small></div>
+            </div>
+            <div class="note note-3">
+                <span class="note-dot"></span>
+                <div><b>Пульс 78 уд/мин</b><small>в норме · 10 минут назад</small></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУНКЦИИ -->
+    <section class="features container" id="features">
+        <div class="section-head">
+            <h2 class="section-title">Всё под рукой</h2>
+            <p class="section-text">Шесть функций, которые экономят время и нервы всей семье</p>
+        </div>
+
+        <div class="cards">
+            <div class="card card-big card-yellow reveal">
+                <h3>Кнопка SOS</h3>
+                <p>Одно касание — и голосовое сообщение с адресом получат все попечители и дежурный врач.</p>
+                <img src="img/sos.png" alt="Кнопка SOS" class="card-img img-sos">
+            </div>
+            <div class="card reveal">
+                <h3>Напоминания</h3>
+                <p>Вслух напомним о таблетках и визитах, а вы увидите, что всё принято.</p>
+                <img src="img/tasks.png" alt="Задачи на день" class="card-img">
+            </div>
+            <div class="card reveal">
+                <h3>Здоровье под присмотром</h3>
+                <p>Пульс, давление и шаги с часов или браслета.</p>
+                <img src="img/pulse.png" alt="Пульс" class="card-img img-pulse">
+                <img src="img/steps.png" alt="Активность" class="card-img img-steps">
+            </div>
+            <div class="card reveal">
+                <h3>Проверенные сиделки</h3>
+                <p>Документы проверены, есть опыт, цены и отзывы других семей.</p>
+                <img src="img/sitter.png" alt="Карточка сиделки" class="card-img">
+            </div>
+            <div class="card reveal">
+                <h3>Запись к врачу</h3>
+                <p>Поликлиника, врач и удобное время — без звонков и очередей.</p>
+                <img src="img/doctor.png" alt="Выбор времени" class="card-img">
+            </div>
+            <div class="card reveal">
+                <h3>Чаты и голосовой помощник</h3>
+                <p>Переписка с семьёй, врачами и сиделкой. Помощник понимает голос.</p>
+                <img src="img/chat.png" alt="Чат" class="card-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ДВА ЭКРАНА -->
+    <section class="two">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="two-title">Один близкий —<br>два экрана</h2>
+                <p class="section-text">Аккаунты связываются по коду из профиля — без паролей и сложных настроек.</p>
+            </div>
+            <div class="two-cols">
+                <div class="two-col reveal">
+                    <span class="pill">Попечитель</span>
+                    <h3>Всё видите и всем управляете</h3>
+                    <p>Календарь, напоминания, визиты сиделки и записи к врачам. Можно добавить событие в календарь близкого прямо со своего телефона.</p>
+                    <div class="laptop"><img src="img/screen-calendar.jpg" alt="Календарь попечителя"></div>
+                </div>
+                <div class="two-col reveal">
+                    <span class="pill">Подопечный</span>
+                    <h3>Только нужное — крупно и понятно</h3>
+                    <p>Таблетки на сегодня, связь с родными и кнопка SOS. Крупный текст, озвучивание и голосовые подсказки.</p>
+                    <div class="laptop"><img src="img/screen-ward.jpg" alt="Экран подопечного"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КАК НАЧАТЬ -->
+    <section class="steps container" id="steps">
+        <div class="section-head">
+            <h2 class="section-title">Как начать</h2>
+            <p class="section-text">Три шага — и вы всегда знаете, как дела у близкого</p>
+        </div>
+        <div class="steps-line"></div>
+        <div class="steps-list">
+            <div class="step reveal">
+                <span class="step-num">01</span>
+                <h3>Установите Блимо</h3>
+                <p>Скачайте приложение себе и близкому. Вход по номеру телефона.</p>
+            </div>
+            <div class="step reveal">
+                <span class="step-num">02</span>
+                <h3>Подключите близкого</h3>
+                <p>Введите код из его профиля — аккаунты свяжутся автоматически.</p>
+            </div>
+            <div class="step reveal">
+                <span class="step-num">03</span>
+                <h3>Будьте спокойны</h3>
+                <p>Напоминания, здоровье и SOS работают, даже когда вы далеко.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews container" id="reviews">
+        <h2 class="section-title">Более <span data-number="1000">0</span>+ пользователей</h2>
+        <div class="reviews-list">
+            <div class="review reveal">
+                <p>Мама живёт одна, и я постоянно переживала, всё ли у неё в порядке. С приложением стало намного спокойнее: я вижу, что важные задачи выполнены. Теперь наши разговоры не про проверки, а просто про жизнь.</p>
+                <div class="review-author"><img src="img/avatar9.png" alt="">Анна, 34 года</div>
+            </div>
+            <div class="review reveal">
+                <p>После операции отец временно остался один дома. Через приложение мы настроили напоминания, нашли сиделку и поддерживали связь. Самое ценное — чувство уверенности, что я ничего не упущу.</p>
+                <div class="review-author"><img src="img/avatar1.png" alt="">Дмитрий, 39 лет</div>
+            </div>
+            <div class="review reveal">
+                <p>Дочь живёт далеко и часто переживает за меня. Сейчас многие напоминания приходят через приложение, и мне самой удобнее следить за делами. А дочке спокойнее.</p>
+                <div class="review-author"><img src="img/avatar5.png" alt="">Валентина Васильевна, 72 года</div>
+            </div>
+            <div class="review reveal">
+                <p>Для меня Блимо — это не про контроль, а про спокойствие. Когда мама не отвечает на звонок, уже не возникает паники: я знаю, где посмотреть информацию.</p>
+                <div class="review-author"><img src="img/avatar3.png" alt="">Елена, 38 лет</div>
+            </div>
+            <div class="review reveal">
+                <p>После выписки из больницы сын помог установить приложение. Я получаю напоминания о лекарствах и обследованиях, и не нужно записывать на бумажках.</p>
+                <div class="review-author"><img src="img/avatar7.png" alt="">Николай Сергеевич, 75 лет</div>
+            </div>
+            <div class="review reveal">
+                <p>Бабушка живёт в другом городе. Сейчас я могу поставить напоминание или просто написать ей через приложение. Это помогает чувствовать, что мы всё равно рядом.</p>
+                <div class="review-author"><img src="img/avatar10.png" alt="">Марина, 36 лет</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДПИСКА -->
+    <section class="price container" id="price">
+        <div class="section-head">
+            <h2 class="section-title">Подписка</h2>
+            <p class="section-text">Основное — бесплатно. Блимо Плюс открывает всё, чтобы заботиться без лишних хлопот.</p>
+        </div>
+        <div class="price-list">
+            <div class="price-card reveal">
+                <h3>Бесплатно</h3>
+                <div class="price-sum">0 ₽</div>
+                <p class="price-period">навсегда</p>
+                <ul>
+                    <li>— Кнопка SOS</li>
+                    <li>— Напоминания о лекарствах</li>
+                    <li>— Календарь и чек-лист дел</li>
+                    <li>— Чаты и звонки с близкими</li>
+                </ul>
+                <a href="#download" class="btn">Скачать →</a>
+            </div>
+            <div class="price-card price-card-yellow reveal">
+                <h3>Блимо Плюс</h3>
+                <div class="price-sum">299 ₽</div>
+                <p class="price-period">в месяц · или 2 990 ₽ в год</p>
+                <ul>
+                    <li>— Всё из бесплатной версии</li>
+                    <li>— Поиск сиделок с фильтрами</li>
+                    <li>— Пульс, давление и шаги с часов</li>
+                    <li>— История услуг и протоколы приёмов</li>
+                </ul>
+                <a href="#download" class="btn btn-white">Попробовать →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВОПРОСЫ -->
+    <section class="faq container" id="faq">
+        <h2 class="section-title">Вопросы и ответы</h2>
+        <div class="faq-wrap">
+            <div class="faq-list">
+                <div class="faq-item open">
+                    <div class="faq-question">Нужно ли устанавливать приложение обоим пользователям? <span>⌄</span></div>
+                    <div class="faq-answer">Да. Попечитель и близкий человек подключаются друг к другу через код.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Нужно ли платить за использование? <span>⌄</span></div>
+                    <div class="faq-answer">Базовые функции приложения доступны бесплатно.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Можно ли общаться через приложение? <span>⌄</span></div>
+                    <div class="faq-answer">Да. В «Блимо» доступны чаты и звонки с близкими, врачами и сиделкой.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Что происходит после нажатия кнопки SOS? <span>⌄</span></div>
+                    <div class="faq-answer">Попечитель получает уведомление и может быстро связаться с близким человеком.</div>
+                </div>
+            </div>
+            <div class="faq-help">
+                <img src="img/bee.png" alt="пчелка" class="faq-bee">
+                <p>Не нашли ответ?<br>Напишите нам: <a href="mailto:support@blimo.ru">support@blimo.ru</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СКАЧАТЬ -->
+    <section class="download container" id="download">
+        <div class="download-box">
+            <div class="download-text">
+                <h2>Будьте рядом,<br>даже когда далеко</h2>
+                <p>Скачайте Блимо бесплатно и подключите близкого за пару минут.</p>
+                <div class="stores">
+                    <span class="store">App Store</span>
+                    <span class="store">Google Play</span>
+                    <span class="store">RuStore</span>
+                </div>
+            </div>
+            <div class="phones">
+                <img src="img/bee.png" alt="" class="download-bee">
+                <img src="img/phone-main.jpg" alt="Главная в телефоне" class="phone phone-1">
+                <img src="img/phone-calendar.jpg" alt="Календарь в телефоне" class="phone phone-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer container">
+        <div class="footer-top">
+            <div>
+                <h3>Контакты</h3>
+                <a href="mailto:support@blimo.ru">support@blimo.ru</a>
+                <a href="tel:+79997861554">+7 (999) 786 15 54</a>
+            </div>
+            <div class="footer-stores">
+                <span>→ App Store</span>
+                <span>→ Google Play</span>
+                <span>→ RuStore</span>
+            </div>
+        </div>
+        <div class="footer-logo">БЛИМО</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
