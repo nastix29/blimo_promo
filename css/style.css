@@ -1,4 +1,3 @@
-/* ===== ОБЩЕЕ ===== */
 * {
     margin: 0;
     padding: 0;
@@ -33,7 +32,6 @@ section {
     padding-bottom: 120px;
 }
 
-/* кнопка */
 .btn {
     display: inline-block;
     background: #FDC530;
@@ -56,7 +54,6 @@ section {
     background: #FFF4D1;
 }
 
-/* заголовки секций */
 .section-head {
     display: flex;
     justify-content: space-between;
@@ -79,7 +76,6 @@ section {
     max-width: 840px;
 }
 
-/* плавное появление (класс добавляет js) */
 .reveal {
     opacity: 0;
     transform: translateY(40px);
@@ -91,7 +87,6 @@ section {
     transform: translateY(0);
 }
 
-/* ===== ШАПКА ===== */
 .header {
     position: fixed;
     top: 0;
@@ -154,7 +149,6 @@ section {
     border-radius: 2px;
 }
 
-/* ===== ПЕРВЫЙ ЭКРАН ===== */
 .hero {
     position: relative;
     height: 100vh;
@@ -193,7 +187,6 @@ section {
     animation-delay: 1.5s;
 }
 
-/* пчелка летает вверх-вниз */
 @keyframes fly {
     0%   { transform: translateY(0) rotate(0deg); }
     50%  { transform: translateY(-20px) rotate(4deg); }
@@ -237,13 +230,11 @@ section {
     animation-delay: 1s;
 }
 
-/* сердечко пульсирует */
 @keyframes beat {
     0%, 100% { transform: scale(1); }
     50%      { transform: scale(1.1); }
 }
 
-/* ===== ЗАБОТА СТАЛА ПРОЩЕ ===== */
 .care {
     display: flex;
     align-items: center;
@@ -304,7 +295,6 @@ section {
     margin-top: 10px;
 }
 
-/* ноутбук: просто рамка вокруг картинки */
 .laptop {
     background: #1c1c1e;
     padding: 2.5% 2.5% 2.5%;
@@ -317,7 +307,6 @@ section {
     border-radius: 4px;
 }
 
-/* уведомления */
 .note {
     position: absolute;
     display: flex;
@@ -360,7 +349,6 @@ section {
 .note-2 { top: 45%;    left: -80px; }
 .note-3 { bottom: 10px; right: 20px; }
 
-/* ===== ФУНКЦИИ ===== */
 .cards {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -446,7 +434,6 @@ section {
     transform: rotate(4deg);
 }
 
-/* ===== ДВА ЭКРАНА ===== */
 .two {
     background: #FFF4D1;
 }
@@ -473,7 +460,6 @@ section {
     align-self: flex-start;
 }
 
-/* ноутбуки всегда внизу и одного размера */
 .two-col .laptop {
     margin-top: auto;
 }
@@ -508,7 +494,6 @@ section {
     text-transform: uppercase;
 }
 
-/* ===== КАК НАЧАТЬ ===== */
 .steps-line {
     height: 2px;
     background: #000;
@@ -531,7 +516,6 @@ section {
     padding-top: 50px;
 }
 
-/* желтая точка на линии */
 .step::before {
     content: '';
     position: absolute;
@@ -564,7 +548,6 @@ section {
     max-width: 500px;
 }
 
-/* ===== ОТЗЫВЫ ===== */
 .reviews .section-title {
     margin-bottom: 60px;
 }
@@ -606,7 +589,6 @@ section {
     border-radius: 50%;
 }
 
-/* ===== ПОДПИСКА ===== */
 .price-list {
     display: flex;
     gap: 40px;
@@ -653,7 +635,6 @@ section {
     margin-bottom: 60px;
 }
 
-/* ===== ВОПРОСЫ ===== */
 .faq .section-title {
     margin-bottom: 60px;
 }
@@ -693,7 +674,6 @@ section {
     padding: 0 40px 36px;
 }
 
-/* открытый вопрос */
 .faq-item.open .faq-answer {
     display: block;
 }
@@ -717,7 +697,6 @@ section {
     text-decoration: underline;
 }
 
-/* ===== СКАЧАТЬ ===== */
 .download-box {
     display: flex;
     background: #FDC530;
@@ -799,7 +778,6 @@ section {
     animation: phone2 5s ease-in-out infinite;
 }
 
-/* телефоны качаются в разные стороны */
 @keyframes phone1 {
     0%, 100% { transform: rotate(-6deg) translateY(0); }
     50%      { transform: rotate(-6deg) translateY(-16px); }
@@ -819,7 +797,6 @@ section {
     animation: fly 4s ease-in-out infinite;
 }
 
-/* ===== ПОДВАЛ ===== */
 .footer {
     padding-top: 120px;
     overflow: hidden;
@@ -865,10 +842,6 @@ section {
     margin-top: 60px;
 }
 
-
-/* ================================= */
-/* ===== АДАПТИВ: LAPTOP 1440 ===== */
-/* ================================= */
 @media (max-width: 1440px) {
     .container { padding-left: 30px; padding-right: 30px; }
     section { padding-top: 90px; padding-bottom: 90px; }
@@ -897,15 +870,10 @@ section {
     .footer-top, .footer-top h3 { font-size: 30px; }
 }
 
-
-/* ====================================== */
-/* ===== АДАПТИВ: TABLET HOR 1194 ===== */
-/* ====================================== */
 @media (max-width: 1194px) {
     .container { padding-left: 25px; padding-right: 25px; }
     .header { padding: 12px 25px; }
 
-    /* меню прячем, показываем бургер */
     .menu {
         display: none;
         position: absolute;
@@ -934,10 +902,6 @@ section {
     .card-img { width: 80%; }
 }
 
-
-/* ====================================== */
-/* ===== АДАПТИВ: TABLET VERT 834 ===== */
-/* ====================================== */
 @media (max-width: 834px) {
     .container { padding-left: 40px; padding-right: 40px; }
     section { padding-top: 80px; padding-bottom: 80px; }
@@ -951,7 +915,6 @@ section {
 
     .section-head { flex-direction: column; gap: 16px; }
 
-    /* карточки в 2 колонки, sos и чаты на всю ширину */
     .cards { grid-template-columns: 1fr 1fr; }
     .card, .cards .card:nth-child(2), .cards .card:nth-child(3) { grid-column: span 1; }
     .card-big, .cards .card:nth-child(6) { grid-column: span 2; }
@@ -978,10 +941,6 @@ section {
     .footer-top { flex-direction: column; }
 }
 
-
-/* ==================================== */
-/* ===== АДАПТИВ: MOBILE 375 ===== */
-/* ==================================== */
 @media (max-width: 600px) {
     .container { padding-left: 16px; padding-right: 16px; }
     .header { padding: 10px 16px; }
@@ -1009,7 +968,6 @@ section {
     .stat-unit { font-size: 14px; }
     .stat p { font-size: 13px; }
 
-    /* уведомления на телефоне маленькие */
     .note { padding: 8px 14px 8px 10px; gap: 8px; border-radius: 14px; }
     .note b { font-size: 12px; }
     .note small { font-size: 10px; }
@@ -1018,7 +976,6 @@ section {
     .note-1 { left: 0; top: -20px; }
     .note-3 { right: 0; bottom: -10px; }
 
-    /* все карточки в одну колонку */
     .cards { grid-template-columns: 1fr; }
     .card, .card-big, .cards .card:nth-child(2), .cards .card:nth-child(3), .cards .card:nth-child(6) { grid-column: span 1; }
     .card { height: 420px; padding: 24px; }
