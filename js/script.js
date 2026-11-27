@@ -1,4 +1,3 @@
-// 1. Шапка: при прокрутке страницы добавляем белый фон
 var header = document.querySelector('.header');
 
 window.addEventListener('scroll', function () {
@@ -9,8 +8,6 @@ window.addEventListener('scroll', function () {
     }
 });
 
-
-// 2. Бургер-меню (на планшете и телефоне)
 var burger = document.getElementById('burger');
 var menu = document.querySelector('.menu');
 
@@ -18,7 +15,6 @@ burger.addEventListener('click', function () {
     menu.classList.toggle('open');
 });
 
-// закрываем меню, когда нажали на пункт
 var menuLinks = document.querySelectorAll('.menu a');
 for (var i = 0; i < menuLinks.length; i++) {
     menuLinks[i].addEventListener('click', function () {
@@ -27,8 +23,6 @@ for (var i = 0; i < menuLinks.length; i++) {
 }
 
 
-// 3. Плавное появление блоков при прокрутке
-// когда элемент появляется на экране, добавляем ему класс visible
 var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -42,8 +36,6 @@ for (var i = 0; i < animItems.length; i++) {
     observer.observe(animItems[i]);
 }
 
-
-// 4. Уведомления возле ноутбука появляются по очереди
 var notes = document.querySelectorAll('.note');
 var notesShown = false;
 
@@ -60,14 +52,12 @@ var notesObserver = new IntersectionObserver(function (entries) {
 
 notesObserver.observe(document.querySelector('.care-right'));
 
-
-// 5. Счетчики: числа растут от 0 до нужного значения
 var numbers = document.querySelectorAll('[data-number]');
 
 function countUp(el) {
     var target = Number(el.getAttribute('data-number'));
     var current = 0;
-    var step = Math.ceil(target / 40); // примерно 40 шагов
+    var step = Math.ceil(target / 40); 
 
     var timer = setInterval(function () {
         current = current + step;
@@ -93,7 +83,6 @@ for (var i = 0; i < numbers.length; i++) {
 }
 
 
-// 6. Вопросы и ответы: открываем ответ по клику
 var faqItems = document.querySelectorAll('.faq-item');
 
 for (var i = 0; i < faqItems.length; i++) {
